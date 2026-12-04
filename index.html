@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amorf Restorasyon Mimarlık</title>
+<meta name="description" content="Balıkesir merkezli restorasyon ve mimarlık ofisi. Tescilli ve tarihi yapılar için rölöve, restorasyon projesi, koruma kurulu süreci ve uygulama.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion, hushed: an architect's monograph for a restoration office
+   IDEA   a restoration drawing sheet: one exact line elevation, fine rules, dimension marks
+   PICTURE a large hand-built elevation of a two-storey Ayvalık stone house with cumba, drawn line by line on a concrete plane
+   COLOUR white, near-black ink, concrete planes, black bands, safety yellow on the WhatsApp button only
+   TYPE   Hanken Grotesk 300/500 for display, Hanken Grotesk 400 for text
+   LAYOUT laptop: title column left, drawing plane running to the right edge; phone: title, drawing, buttons */
+:root{color-scheme:light;--bg:#ffffff;--ink:#141414;--mute:#5c5c58;--plane:#e3e3df;--rule:#d4d4cf;--dark:#141414;--dark-ink:#f1f0eb;--yel:#ffe600}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,48px);font-weight:400}
+h3{font-size:21px;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{color:inherit}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;font:500 16px/1 "Hanken Grotesk",sans-serif;text-decoration:none;border:1px solid currentColor;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.wa{background:var(--yel);color:#141414;border-color:var(--yel)}
+.btn.wa:hover{background:#141414;color:var(--yel);border-color:#141414}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.nowrap{white-space:nowrap}
+
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font-weight:600;font-size:19px;letter-spacing:.08em;text-decoration:none;margin-right:auto}
+.logo span{font-weight:300;letter-spacing:0;margin-left:8px;color:var(--mute)}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:10px 12px;text-decoration:none;font-size:15px;color:var(--mute)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:900px){.nav ul{display:none}}
+@media(max-width:420px){.logo span{display:none}}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - 64px),860px);border-bottom:1px solid var(--rule)}
+.hero .txt{padding:clamp(40px,6vw,96px) clamp(24px,4vw,64px) clamp(32px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.hero h1{font-size:clamp(40px,5vw,68px);font-weight:300;margin-bottom:24px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
+.facts div{padding:16px 12px 0 0}
+.facts b{display:block;font-size:clamp(26px,2.6vw,36px);font-weight:400;letter-spacing:-.02em;line-height:1.1}
+.facts span{font-size:14px;color:var(--mute)}
+.sheet{background:var(--plane);position:relative;display:flex;flex-direction:column}
+.sheet .fig{flex:1;position:relative;min-height:420px}
+.sheet svg{position:absolute;inset:0;width:100%;height:100%}
+
+.cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px max(5vw,16px) 16px 24px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 2.6s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.hero .txt{padding-right:max(5vw,16px);gap:32px}.sheet .fig{min-height:0;aspect-ratio:1/1}.hero .facts{order:3}}
+
+.photo{position:relative;height:clamp(320px,62vw,760px);background:var(--dark)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.photo figcaption{position:absolute;left:max(5vw,16px);bottom:24px;max-width:min(520px,calc(100% - 32px));background:var(--bg);color:var(--ink);padding:16px 20px;font-size:15px}
+.photo figcaption b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
+
+.law .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.law h2{font-size:clamp(32px,4.4vw,56px);font-weight:300}
+.law p{font-size:18px;max-width:52ch}
+.law small{display:block;margin-top:16px;font-size:14px;color:var(--mute)}
+
+.steps{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:4em minmax(0,16em) minmax(0,1fr);gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule)}
+.steps .n{font-size:15px;color:var(--mute)}
+.steps h3{font-size:clamp(22px,2.2vw,28px);font-weight:400}
+.steps p{color:var(--mute);max-width:56ch}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+@media(max-width:760px){.steps li{grid-template-columns:4em minmax(0,1fr);gap:4px 8px}.steps .n{white-space:nowrap}.steps p{grid-column:2}.head,.law .wrap{grid-template-columns:1fr}}
+
+#hizmetler{background:var(--dark);color:var(--dark-ink)}
+#hizmetler .lead{color:#b4b3ad}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-top:1px solid #3d3d3a}
+.svc div{padding:28px 28px 32px 0;border-bottom:1px solid #3d3d3a}
+.svc h3{font-weight:400;font-size:24px;margin-bottom:10px}
+.svc p{color:#b4b3ad;max-width:34ch}
+@media(max-width:860px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}}
+
+.work{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);margin-top:48px;align-items:start}
+.work+.work{margin-top:clamp(56px,8vw,112px)}
+.work.rev{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.work.rev .pics{order:2}
+.pics{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:6px}
+.pics img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.pics img:first-child{grid-row:span 2;aspect-ratio:auto}
+.pics.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pics.two img:first-child{grid-row:auto;aspect-ratio:3/4}
+.work .meta{font-size:14px;color:var(--mute);padding-bottom:12px;margin-bottom:20px;border-bottom:1px solid var(--rule)}
+.work h3{font-size:clamp(26px,2.6vw,34px);font-weight:400;margin-bottom:16px}
+.work p+p{margin-top:12px}
+.role{margin-top:20px!important;padding:14px 16px;background:var(--plane);font-size:15px}
+.work .txt{position:sticky;top:96px}
+@media(max-width:800px){.work,.work.rev{grid-template-columns:1fr}.work.rev .pics{order:0}.work .txt{position:static}}
+
+#yardim{background:var(--plane)}
+.aid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:40px}
+.aid div{background:var(--bg);padding:28px 24px}
+.aid h3{font-weight:400;font-size:24px;margin-bottom:10px}
+.aid p{color:var(--mute)}
+.src{margin-top:24px!important;font-size:14px;color:var(--mute);max-width:76ch}
+@media(max-width:640px){.aid{grid-template-columns:1fr}}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about p{margin-top:16px;max-width:58ch}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.list li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.list b{font-weight:400;color:var(--mute)}
+@media(max-width:760px){.about{grid-template-columns:1fr}.list li{grid-template-columns:7.5em minmax(0,1fr)}}
+
+#iletisim{background:var(--dark);color:var(--dark-ink)}
+.ct{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:end}
+.ct h2{font-size:clamp(34px,4.6vw,60px);font-weight:300}
+.ct p{margin:20px 0 32px;max-width:50ch;color:#b4b3ad}
+.ct .acts{display:flex;gap:12px;flex-wrap:wrap}
+.ct .btn:not(.wa):hover{background:var(--dark-ink);color:#141414;border-color:var(--dark-ink)}
+.ct dl{margin:0;border-top:1px solid #3d3d3a}
+.ct dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid #3d3d3a}
+.ct dt{color:#b4b3ad}
+.ct dd{margin:0}
+.ct dd a{text-decoration:none}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+
+footer{background:var(--dark);color:#9a9994;padding:24px max(5vw,16px) 32px;font-size:14px;border-top:1px solid #2e2e2b}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#ust">AMORF<span>Restorasyon Mimarlık</span></a>
+  <ul>
+    <li><a href="#surec">Süreç</a></li>
+    <li><a href="#hizmetler">Hizmetler</a></li>
+    <li><a href="#calismalar">Çalışmalar</a></li>
+    <li><a href="#yardim">Devlet yardımı</a></li>
+    <li><a href="#hakkimizda">Hakkımızda</a></li>
+  </ul>
+  <a class="btn" href="#iletisim">İletişim</a>
+</div></header>
+
+<section class="hero" id="ust">
+  <div class="txt">
+    <div>
+      <h1>Tarihi yapınız, rölöveden uygulamaya tek elden.</h1>
+      <p class="lead">Tescilli ve tarihi yapılarda belgeleme, restorasyon projesi, koruma kurulu süreci ve uygulamayı aynı ekip yürütür.</p>
+      <div class="acts">
+        <a class="btn wa" href="https://wa.me/905374861092?text=Merhaba%2C%20tarihi%20yap%C4%B1m%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a>
+        <a class="btn" href="#surec">Süreç nasıl işler?</a>
+      </div>
+    </div>
+    <div class="facts">
+      <div><b>22 yıl</b><span>mimarlık deneyimi</span></div>
+      <div><b>6 adım</b><span>rölöveden teslime</span></div>
+      <div><b>5 il</b><span>Balıkesir ve çevresi</span></div>
+    </div>
+  </div>
+  <div class="sheet">
+    <div class="fig"><svg id="cizim" viewBox="0 0 600 660" preserveAspectRatio="xMidYMid meet" role="img" aria-label="İki katlı, cumbalı taş bir evin ön görünüş çizimi"></svg></div>
+    <div class="cap"><span>Ön görünüş, temsili çizim</span><span>Ayvalık tipi taş ev</span></div>
+  </div>
+</section>
+
+<figure class="photo" style="margin:0">
+  <img src="ayv3.jpg" alt="Ayvalık'taki Rum evinde çatısı açılmış oda ve ahşap kirişler" loading="lazy">
+  <figcaption><b>Ayvalık, Rum evi</b>Su alan çatı yüzünden çürüyen kirişler tek tek sökülüyor, sağlam olan korunuyor.</figcaption>
+</figure>
+
+<section class="band law"><div class="wrap">
+  <h2>Kurul izni olmadan tarihi yapıya dokunulmaz.</h2>
+  <div>
+    <p>Tescilli bir yapıda koruma bölge kurulu kararı alınmadan inşai ya da fiziki müdahale yapılamaz. Bu yüzden iş tadilatla değil, yapının doğru belgelenmesiyle başlar.</p>
+    <small>2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu</small>
+  </div>
+</div></section>
+
+<section class="band" id="surec" style="padding-top:0"><div class="wrap">
+  <div class="head">
+    <h2>Restorasyon altı adımda ilerler</h2>
+    <p class="lead">Projeyi çizen ekip uygulamada da sahada olur. Her adım bir öncekinin üzerine kurulur.</p>
+  </div>
+  <ol class="steps">
+    <li><span class="n">Adım 1</span><h3>Rölöve</h3><p>Yapının bugünkü hali ölçülür ve çizilir: planlar, kesitler, görünüşler, hasarlar.</p></li>
+    <li><span class="n">Adım 2</span><h3>Restitüsyon</h3><p>Yapının özgün hali araştırılır, sonradan eklenenler ve kaybolan parçalar belirlenir.</p></li>
+    <li><span class="n">Adım 3</span><h3>Restorasyon projesi</h3><p>Neyin korunacağı, neyin onarılacağı ve hangi malzemeyle yapılacağı projeye dökülür.</p></li>
+    <li><span class="n">Adım 4</span><h3>Kurul onayı</h3><p>Proje Kültür Varlıklarını Koruma Bölge Kurulu'na sunulur ve onay süreci takip edilir.</p></li>
+    <li><span class="n">Adım 5</span><h3>Uygulama</h3><p>Çürüyen sökülür, sağlam olan korunur. Onarım aslına uygun malzeme ve teknikle yapılır.</p></li>
+    <li><span class="n">Adım 6</span><h3>Teslim</h3><p>Yapı onaylı projeye uygun olarak tamamlanır ve sahibine teslim edilir.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="hizmetler"><div class="wrap">
+  <div class="head">
+    <h2>Hizmetler</h2>
+    <p class="lead">Tasarımdan uygulamaya, taahhüt usulü.</p>
+  </div>
+  <div class="svc">
+    <div><h3>Restorasyon</h3><p>Tescilli ve tarihi yapılarda projeden anahtar teslime restorasyon uygulaması.</p></div>
+    <div><h3>Rölöve ve proje</h3><p>Rölöve, restitüsyon ve restorasyon projelerinin hazırlanması.</p></div>
+    <div><h3>Kurul süreçleri</h3><p>Koruma bölge kurulu başvurusu, revizyonlar ve onay takibi.</p></div>
+    <div><h3>Uygulama</h3><p>Kurul onaylı projeye göre sahada uygulama ve şantiye yönetimi.</p></div>
+    <div><h3>İç mimari tasarım</h3><p>Yaşanacak ya da kullanılacak mekânlar için iç mimari tasarım ve uygulama.</p></div>
+    <div><h3>Onarım ve tadilat</h3><p>Eski yapılarda detaylı onarım ve tadilat işleri.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="calismalar"><div class="wrap">
+  <h2>Çalışmalar</h2>
+  <div class="work">
+    <div class="pics">
+      <img src="hero.jpg" alt="Ayvalık Rum evinde çatısı açılmış iç mekân" loading="lazy">
+      <img src="ayv1.jpg" alt="Ayvalık Rum evinin çatı ve döşeme sökümü" loading="lazy">
+      <img src="ayv2.jpg" alt="Çürümüş ahşap kiriş ucu yakın çekim" loading="lazy">
+    </div>
+    <div class="txt">
+      <div class="meta">Ayvalık, Balıkesir · Devam ediyor</div>
+      <h3>Rum evi restorasyonu</h3>
+      <p>Yıllardır boş kalan bir Rum evi. Su alan çatı yüzünden ahşap kirişler ve döşemeler çürümüştü.</p>
+      <p>Çürüyen her parça tek tek sökülüyor, sağlam olan korunuyor ve yapı aslına uygun malzemeyle yeniden kuruluyor.</p>
+    </div>
+  </div>
+  <div class="work rev">
+    <div class="pics two">
+      <img src="hor1.jpg" alt="Kubbe üzerinde horasan sıva uygulaması" loading="lazy">
+      <img src="hor2.jpg" alt="Horasan sıva tamamlanmış kubbe" loading="lazy">
+    </div>
+    <div class="txt">
+      <div class="meta">İstanbul</div>
+      <h3>Mesih Ali Paşa Camii ve Hırka-i Şerif Camii</h3>
+      <p>Horasan sıva, tonoz onarımı, kalem işi ve altın varak gibi geleneksel tekniklerin uygulandığı iki cami restorasyonu.</p>
+      <p class="role">Yüksek Mimar Erdem Mıh bu iki restorasyon projesinde şantiye şefi olarak görev aldı.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="yardim"><div class="wrap">
+  <div class="head">
+    <h2>Tescilli yapınız için devlet yardımı var</h2>
+    <p class="lead">Kültür ve Turizm Bakanlığı, özel mülkiyetteki tescilli yapıların sahiplerine iki tür yardım veriyor. Başvuru, yapının bulunduğu ildeki Kültür ve Turizm Müdürlüğü'ne yapılır.</p>
+  </div>
+  <div class="aid">
+    <div><h3>Proje yardımı</h3><p>Koruma kuruluna sunulacak rölöve ve restorasyon projelerinin hazırlanması için.</p></div>
+    <div><h3>Uygulama yardımı</h3><p>Kurul onaylı projeye göre yapılacak onarım ve uygulama için.</p></div>
+  </div>
+  <p class="src">Dayanak: Taşınmaz Kültür Varlıklarına Yardım Sağlanmasına Dair Yönetmelik (Resmî Gazete, 27.05.2015). Yardımın kapsamı ve şartları yapıya göre değişir. Yapınızın uygun olup olmadığına ön değerlendirmede birlikte bakarız.</p>
+</div></section>
+
+<section class="band" id="hakkimizda"><div class="wrap about">
+  <div>
+    <h2>Yüksek Mimar Restorasyon Uzmanı Erdem Mıh</h2>
+    <p>Amorf Restorasyon Mimarlık, Yüksek Mimar Restorasyon Uzmanı Erdem Mıh tarafından yürütülür. Erdem Mıh, tarihi yapı restorasyonu, iç mimari tasarım ve detaylı onarım işlerinde tasarımdan uygulamaya kadar süreci üstlenir.</p>
+    <p>Ofis Balıkesir merkezdedir. Balıkesir ve çevre illerdeki işler yerinde yürütülür.</p>
+  </div>
+  <ul class="list">
+    <li><b>Merkez</b><span>Karesi, Balıkesir</span></li>
+    <li><b>Hizmet bölgesi</b><span>Balıkesir, Çanakkale, İzmir, Bursa, Manisa</span></li>
+    <li><b>Çalışma şekli</b><span>Tasarımdan uygulamaya, taahhüt usulü</span></li>
+    <li><b>Deneyim</b><span>Mimarlıkta 22 yıl</span></li>
+  </ul>
+</div></section>
+
+<section class="band" id="iletisim"><div class="wrap ct">
+  <div>
+    <h2>Yapınızın fotoğrafını gönderin, ücretsiz ön değerlendirme yapalım.</h2>
+    <p>Birkaç fotoğraf ve yapının bulunduğu yer yeterli. Yapının durumunu, izin sürecini ve olası yardımları birlikte konuşuruz.</p>
+    <div class="acts">
+      <a class="btn wa" href="https://wa.me/905374861092?text=Merhaba%2C%20tarihi%20yap%C4%B1m%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a>
+      <a class="btn" href="https://www.instagram.com/amorf.restorasyon.mimarlik/">Instagram</a>
+    </div>
+  </div>
+  <dl>
+    <div><dt>WhatsApp</dt><dd class="nowrap"><a href="https://wa.me/905374861092">0537 486 10 92</a></dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/amorf.restorasyon.mimarlik/">@amorf.restorasyon.mimarlik</a></dd></div>
+    <div><dt>Ofis</dt><dd>Karesi, Balıkesir</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Amorf Restorasyon Mimarlık Ticaret Limited Şirketi</span>
+  <span>© 2026 · amorfmimarlik.com.tr</span>
+</div></footer>
+
+<script>
+{
+const svg=document.getElementById('cizim');
+const L=[];const A=[];
+const ln=(x1,y1,x2,y2,w=1)=>L.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke-width="${w}" pathLength="1" class="draw"/>`);
+const rc=(x,y,w,h,sw=1)=>L.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" stroke-width="${sw}" pathLength="1" class="draw"/>`);
+const pt=(d,sw=1)=>L.push(`<path d="${d}" stroke-width="${sw}" pathLength="1" class="draw"/>`);
+const fx0=110,fx1=490,G=600;
+/* ground and façade */
+ln(40,G,560,G,2.2);
+rc(fx0,200,fx1-fx0,G-200,1.6);
+rc(fx0-6,392,fx1-fx0+12,12,1.2);
+rc(fx0-10,186,fx1-fx0+20,14,1.2);
+/* hipped roof with tile courses */
+pt(`M${fx0-26} 186 L222 118 L378 118 L${fx1+26} 186 Z`,1.6);
+for(let y=128;y<186;y+=9){const t=(y-118)/68;ln(222-(222-fx0+26)*t,y,378+(fx1+26-378)*t,y,.6)}
+rc(398,92,24,40,1.2);rc(394,86,32,7,1);
+/* stone coursing, ground floor, clipped around openings */
+const stones=[];let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+for(let y=404,row=0;y<G;y+=17,row++){ln(fx0,y,fx1,y,.5);let x=fx0+(row%2?14:0)+r()*20;while(x<fx1){stones.push(`<line x1="${x.toFixed(1)}" y1="${y}" x2="${x.toFixed(1)}" y2="${Math.min(y+17,G)}" stroke-width=".5"/>`);x+=26+r()*22}}
+/* openings, ground */
+const door='M275 600 L275 492 A25 25 0 0 1 325 492 L325 600';
+A.push(`<path d="${door}" />`);
+pt(door,1.4);pt('M268 600 L268 488 A32 32 0 0 1 332 488 L332 600',1);
+for(let k=0;k<5;k++){const a=Math.PI*(k+1)/6;ln(300,492,300-25*Math.cos(a),492-25*Math.sin(a),.6)}
+ln(275,492,325,492,.8);ln(300,492,300,600,.8);
+[[145,470],[415,470]].forEach(([x,y])=>{A.push(`<rect x="${x-6}" y="${y-10}" width="52" height="86"/>`);rc(x,y,40,70,1.3);rc(x-6,y-10,52,10,1);rc(x-4,y+70,48,6,1);for(let i=1;i<5;i++)ln(x+i*8,y,x+i*8,y+70,.6)});
+/* cumba with brackets */
+rc(226,214,148,168,1.6);rc(220,206,160,10,1.1);rc(220,380,160,10,1.1);
+[[236],[364]].forEach(([x])=>{pt(`M${x} 390 L${x} 404 L${x+(x<300?14:-14)} 404 Z`,1);ln(x,390,x+(x<300?22:-22),440,1);});
+[240,282,324].forEach(x=>{rc(x,236,36,118,1.2);ln(x,276,x+36,276,.7);ln(x+18,236,x+18,354,.6)});
+/* upper side windows with shutters */
+[[142],[420]].forEach(([x])=>{rc(x,236,38,104,1.3);ln(x,272,x+38,272,.7);ln(x+19,236,x+19,340,.6);rc(x-14,236,12,104,.9);rc(x+40,236,12,104,.9);for(let y=244;y<338;y+=8){ln(x-12,y,x-4,y,.4);ln(x+42,y,x+50,y,.4)}rc(x-6,226,50,8,1);rc(x-4,340,46,6,1)});
+/* dimension lines */
+const dim=(x1,y1,x2,y2,t,vert)=>{ln(x1,y1,x2,y2,.7);const tk=(x,y)=>ln(x-5,y+5,x+5,y-5,1);tk(x1,y1);tk(x2,y2);
+ const mx=(x1+x2)/2,my=(y1+y2)/2;L.push(vert?`<text x="${mx-10}" y="${my}" transform="rotate(-90 ${mx-10} ${my})" text-anchor="middle">${t}</text>`:`<text x="${mx}" y="${my-8}" text-anchor="middle">${t}</text>`)};
+dim(fx0,630,fx1,630,'9,60',0);ln(fx0,606,fx0,636,.5);ln(fx1,606,fx1,636,.5);
+dim(66,G,66,118,'8,40',1);ln(60,118,216,118,.4);
+dim(536,G,536,404,'3,20',1);dim(536,392,536,200,'3,40',1);ln(492,404,542,404,.4);ln(492,200,542,200,.4);
+svg.innerHTML=`<defs><mask id="m"><rect x="0" y="0" width="600" height="660" fill="#fff"/><g fill="#000">${A.join('')}</g></mask></defs>
+<g fill="none" stroke="currentColor" stroke-linecap="square">${L.join('')}<g mask="url(#m)" class="stn">${stones.join('')}</g></g>`;
+svg.querySelectorAll('text').forEach(t=>{t.setAttribute('fill','currentColor');t.setAttribute('stroke','none');t.setAttribute('font-size','13');t.style.fontFamily='Hanken Grotesk,sans-serif'});
+svg.querySelector('.stn').animate?.([{opacity:0},{opacity:1}],{duration:1200,delay:1400,fill:'both'});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)svg.querySelector('.stn').getAnimations?.().forEach(a=>a.finish());
+svg.style.color='var(--ink)';
+}
+</script>
+</body>
+</html>
