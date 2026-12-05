@@ -108,12 +108,36 @@ p{margin:0}
 @media(max-width:800px){.work,.work.rev{grid-template-columns:1fr}.work.rev .pics{order:0}.work .txt{position:static}}
 
 #yardim{background:var(--plane)}
-.aid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:40px}
+.aidtop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:40px}
+.aidtop div{background:var(--bg);padding:24px}
+.aidtop b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.aidtop span{display:block;margin-top:8px;color:var(--mute);font-size:15px}
+.aid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:6px}
 .aid div{background:var(--bg);padding:28px 24px}
-.aid h3{font-weight:400;font-size:24px;margin-bottom:10px}
-.aid p{color:var(--mute)}
-.src{margin-top:24px!important;font-size:14px;color:var(--mute);max-width:76ch}
-@media(max-width:640px){.aid{grid-template-columns:1fr}}
+.aid h3{font-weight:400;font-size:22px;margin-bottom:12px}
+.aid ul{margin:0;padding-left:18px;color:var(--mute)}
+.aid li+li{margin-top:6px}
+.aid li b{color:var(--ink);font-weight:500}
+.src{margin-top:24px!important;font-size:14px;color:var(--mute);max-width:80ch}
+@media(max-width:760px){.aidtop{grid-template-columns:1fr}.aid{grid-template-columns:1fr}}
+
+#bolge{border-top:1px solid var(--rule)}
+.mapimg{margin:40px 0 0;width:100%}
+.mapimg img{width:100%;height:auto}
+.tech{margin-top:clamp(56px,8vw,112px)}
+.tech .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.tech h3{font-size:clamp(26px,2.6vw,34px);font-weight:400}
+.tech .top p{color:var(--mute)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px;margin-top:24px}
+.tgrid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tgrid figure{margin:0}
+.tgrid .ph{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:4px}
+.tgrid img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tgrid .ph img:first-child{aspect-ratio:auto;height:100%}
+.tgrid figcaption{margin-top:10px;font-size:15px;color:var(--mute)}
+.tgrid figcaption b{display:block;color:var(--ink);font-weight:500;font-size:17px}
+@media(max-width:900px){.tgrid,.tgrid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.tech .top{grid-template-columns:1fr}}
+@media(max-width:520px){.tgrid,.tgrid.four{grid-template-columns:1fr}}
 
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
 .about p{margin-top:16px;max-width:58ch}
@@ -148,7 +172,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betw
     <li><a href="#surec">Süreç</a></li>
     <li><a href="#hizmetler">Hizmetler</a></li>
     <li><a href="#calismalar">Çalışmalar</a></li>
-    <li><a href="#yardim">Devlet yardımı</a></li>
+    <li><a href="#bolge">Hizmet bölgesi</a></li>
+    <li><a href="#yardim">Devlet desteği</a></li>
     <li><a href="#hakkimizda">Hakkımızda</a></li>
   </ul>
   <a class="btn" href="#iletisim">İletişim</a>
@@ -167,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betw
     <div class="facts">
       <div><b>22 yıl</b><span>mimarlık deneyimi</span></div>
       <div><b>6 adım</b><span>rölöveden teslime</span></div>
-      <div><b>5 il</b><span>Balıkesir ve çevresi</span></div>
+      <div><b>12 il</b><span>Marmara ve Ege</span></div>
     </div>
   </div>
   <div class="sheet">
@@ -220,7 +245,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betw
 </div></section>
 
 <section class="band" id="calismalar"><div class="wrap">
-  <h2>Çalışmalar</h2>
+  <div class="head"><h2>Çalışmalar</h2><p class="lead">Ayvalık'taki konut restorasyonundan İstanbul'daki iki cami restorasyonuna, geleneksel teknikler ve uygulama fotoğrafları.</p></div>
   <div class="work">
     <div class="pics">
       <img src="hero.jpg" alt="Ayvalık Rum evinde çatısı açılmış iç mekân" loading="lazy">
@@ -234,41 +259,72 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betw
       <p>Çürüyen her parça tek tek sökülüyor, sağlam olan korunuyor ve yapı aslına uygun malzemeyle yeniden kuruluyor.</p>
     </div>
   </div>
-  <div class="work rev">
-    <div class="pics two">
-      <img src="hor1.jpg" alt="Kubbe üzerinde horasan sıva uygulaması" loading="lazy">
-      <img src="hor2.jpg" alt="Horasan sıva tamamlanmış kubbe" loading="lazy">
+  <div class="tech">
+    <div class="top"><h3>Mesih Ali Paşa Camii</h3><p>İstanbul · Erdem Mıh bu restorasyonda şantiye şefi olarak görev aldı.</p></div>
+    <div class="tgrid">
+      <figure><div class="ph"><img src="map-kursun1.jpg" alt="Kurşun kaplanmış cami kubbeleri, yukarıdan" loading="lazy"><img src="map-kursun2.jpg" alt="Usta kubbede kurşun kaplama yapıyor" loading="lazy"></div><figcaption><b>Kurşun kaplama</b>Kubbe ve çatıların kurşun örtüsü</figcaption></figure>
+      <figure><div class="ph"><img src="map-kalem1.jpg" alt="Kalem işleri tamamlanmış ana kubbe" loading="lazy"><img src="map-kalem2.jpg" alt="Kalem işi göbek motifinin boyanması" loading="lazy"></div><figcaption><b>Kalem işi</b>Kubbe ve kemerlerdeki bezemeler</figcaption></figure>
+      <figure><div class="ph"><img src="map-tas1.jpg" alt="Minarede yenilenen taş bilezik" loading="lazy"><img src="map-tas2.jpg" alt="Taş bloğun işlenmesi" loading="lazy"></div><figcaption><b>Taş işleri</b>Minare ve cephede taş yenileme</figcaption></figure>
+      <figure><div class="ph"><img src="map-minare1.jpg" alt="Yenilenen ahşap minare külahı iskeleti" loading="lazy"><img src="map-minare2.jpg" alt="Çürümüş eski külah iskeleti" loading="lazy"></div><figcaption><b>Minare külahı</b>Ahşap külah iskeletinin yenilenmesi</figcaption></figure>
+      <figure><div class="ph"><img src="map-iclik2.jpg" alt="Alçı içlik pencerenin onarımı" loading="lazy"><img src="map-iclik1.jpg" alt="Vitraylı pencere içliği atölyede" loading="lazy"></div><figcaption><b>İçlik ve dışlıklar</b>Pencerelerin alçı ve vitray dolguları</figcaption></figure>
+      <figure><div class="ph"><img src="hor1.jpg" alt="Kubbe üzerinde horasan sıva" loading="lazy"><img src="hor2.jpg" alt="Horasan sıvası tamamlanmış kubbe" loading="lazy"></div><figcaption><b>Horasan sıva</b>Kubbelerde geleneksel kireç esaslı sıva</figcaption></figure>
     </div>
-    <div class="txt">
-      <div class="meta">İstanbul</div>
-      <h3>Mesih Ali Paşa Camii ve Hırka-i Şerif Camii</h3>
-      <p>Horasan sıva, tonoz onarımı, kalem işi ve altın varak gibi geleneksel tekniklerin uygulandığı iki cami restorasyonu.</p>
-      <p class="role">Yüksek Mimar Erdem Mıh bu iki restorasyon projesinde şantiye şefi olarak görev aldı.</p>
+  </div>
+  <div class="tech">
+    <div class="top"><h3>Hırka-i Şerif Camii</h3><p>İstanbul · Erdem Mıh bu restorasyonda şantiye şefi olarak görev aldı.</p></div>
+    <div class="tgrid">
+      <figure><div class="ph"><img src="hsc-varak2.jpg" alt="Hat yazısına altın varak uygulanıyor" loading="lazy"><img src="hsc-varak1.jpg" alt="Altın varaklı hat göbeği tamamlanmış kubbe" loading="lazy"></div><figcaption><b>Kalem işi ve altın varak</b>Kubbe hatları ve bezemelerde altın varak</figcaption></figure>
+      <figure><div class="ph"><img src="hsc-alci1.jpg" alt="Usta alçı rölyefi yerine yerleştiriyor" loading="lazy"><img src="hsc-alci2.jpg" alt="Tavan panosundaki alçı rölyef" loading="lazy"></div><figcaption><b>Alçı rölyef</b>Elde dökülen alçı süslemeler</figcaption></figure>
+      <figure><div class="ph"><img src="hsc-tonoz1.jpg" alt="Tonozun tuğla ile yeniden örülmesi" loading="lazy"><img src="hsc-tonoz2.jpg" alt="Eski tonozun kalıp üzerinde sökümü" loading="lazy"></div><figcaption><b>Tonoz sökümü ve örülmesi</b>Bozulan tonozun tuğla ile yeniden örülmesi</figcaption></figure>
     </div>
   </div>
 </div></section>
 
+<section class="band" id="bolge"><div class="wrap">
+  <div class="head">
+    <h2>Hizmet bölgemiz</h2>
+    <p class="lead">Balıkesir'deki ofisimizden Marmara ve Ege'de on iki ile gidiyoruz. Keşif, rölöve ve uygulama yerinde yapılır.</p>
+  </div>
+  <figure class="mapimg"><picture><source media="(max-width:700px)" srcset="turkiye3d-bati.png" width="820" height="598"><img src="turkiye3d.png" width="2048" height="598" loading="lazy" alt="Türkiye haritası. Hizmet verilen on iki il sarı ve yükseltilmiş gösteriliyor: İstanbul, Tekirdağ, Kocaeli, Yalova, Bursa, Bilecik, Çanakkale, Balıkesir, Kütahya, Manisa, Uşak ve İzmir."></picture></figure>
+</div></section>
+
 <section class="band" id="yardim"><div class="wrap">
   <div class="head">
-    <h2>Tescilli yapınız için devlet yardımı var</h2>
-    <p class="lead">Kültür ve Turizm Bakanlığı, özel mülkiyetteki tescilli yapıların sahiplerine iki tür yardım veriyor. Başvuru, yapının bulunduğu ildeki Kültür ve Turizm Müdürlüğü'ne yapılır.</p>
+    <h2>Uygulama desteği: tescilli yapınızın onarımına devlet katkısı</h2>
+    <p class="lead">Kültür ve Turizm Bakanlığı, özel mülkiyetteki tescilli yapıların koruma kurulu onaylı projeye göre onarımı için uygulama yardımı veriyor. Başvuru, yapının bulunduğu ildeki Kültür ve Turizm Müdürlüğü'ne yapılır.</p>
+  </div>
+  <div class="aidtop">
+    <div><b>%70</b><span>Tek yapı için yapılan (münferit) başvuruda, yaklaşık maliyetin en fazla bu kadarı</span></div>
+    <div><b>%80</b><span>Sokak ya da doku bütünlüğü için yapılan toplu başvuruda üst oran</span></div>
+    <div><b class="nowrap">5.782.274 TL</b><span>2026 yılı için yapı başına en yüksek tutar</span></div>
   </div>
   <div class="aid">
-    <div><h3>Proje yardımı</h3><p>Koruma kuruluna sunulacak rölöve ve restorasyon projelerinin hazırlanması için.</p></div>
-    <div><h3>Uygulama yardımı</h3><p>Kurul onaylı projeye göre yapılacak onarım ve uygulama için.</p></div>
+    <div><h3>Başvuru şartları</h3><ul>
+      <li><b>Tescilli ve özel mülk olmalı.</b> Yapı korunması gerekli kültür varlığı olarak tescilli olmalı, sahibi gerçek ya da tüzel kişi olmalı.</li>
+      <li><b>Kurul onaylı proje şart.</b> Uygulama yardımı, Koruma Bölge Kurulunca onaylanmış restorasyon projesine göre yapılacak işler için verilir. Onaylı proje yoksa önce proje hazırlanır.</li>
+      <li><b>Sahibin de katkısı olur.</b> Yardım yaklaşık maliyetin tamamını karşılamaz, kalan kısmı Komisyonun belirlediği oranda malik öder.</li>
+      <li><b>On yıl kuralı.</b> Aynı yapı için aynı konuda, son ödemeden itibaren on yıl geçmeden yeni başvuru değerlendirilmez.</li>
+      <li><b>Maliklerden biri yeter.</b> Hisseli yapılarda maliklerden birinin başvurması yeterlidir.</li>
+    </ul></div>
+    <div><h3>İstenen belgeler ve ödeme</h3><ul>
+      <li><b>Belgeler:</b> başvuru dilekçesi, tescil kararı, son üç ay içinde alınmış mülkiyet belgesi, kurul kararı ve onaylı projeler, kadastral durum belgesi, kapsam, süre ve yaklaşık maliyet raporu, yapının fotoğraf albümü.</li>
+      <li><b>Sözleşme ve ödeme:</b> yardım, il müdürlüğüyle yapılan sözleşmeyle verilir. İlk ödeme en fazla %20, iş en az yarıya geldiğinde %30 ara ödeme, kalanı iş bitip denetlendikten sonra ödenir.</li>
+      <li><b>Dikkat:</b> onaylı projeye aykırı uygulama, yanlış belge ya da işe makul sürede başlanmaması sözleşmenin feshine yol açar ve ödenen yardım yasal faiziyle geri alınır.</li>
+      <li><b>Kontenjan:</b> yardım yıllık bütçeyle sınırlıdır. Onarımı acil olan, mimari değeri yüksek ve yıl içinde bitecek yapılara öncelik verilir.</li>
+    </ul></div>
   </div>
-  <p class="src">Dayanak: Taşınmaz Kültür Varlıklarına Yardım Sağlanmasına Dair Yönetmelik (Resmî Gazete, 27.05.2015). Yardımın kapsamı ve şartları yapıya göre değişir. Yapınızın uygun olup olmadığına ön değerlendirmede birlikte bakarız.</p>
+  <p class="src">Dayanak: Taşınmaz Kültür Varlıklarına Yardım Sağlanmasına Dair Yönetmelik (Resmî Gazete, 27.05.2015) ve 2026/2 sayılı parasal limitler tebliği (Resmî Gazete, 30.01.2026). Başvuru dönemi her yıl Bakanlıkça duyurulur. Yapınızın şartlara uyup uymadığına ve gereken belgelere ön değerlendirmede birlikte bakarız.</p>
 </div></section>
 
 <section class="band" id="hakkimizda"><div class="wrap about">
   <div>
     <h2>Yüksek Mimar Restorasyon Uzmanı Erdem Mıh</h2>
     <p>Amorf Restorasyon Mimarlık, Yüksek Mimar Restorasyon Uzmanı Erdem Mıh tarafından yürütülür. Erdem Mıh, tarihi yapı restorasyonu, iç mimari tasarım ve detaylı onarım işlerinde tasarımdan uygulamaya kadar süreci üstlenir.</p>
-    <p>Ofis Balıkesir merkezdedir. Balıkesir ve çevre illerdeki işler yerinde yürütülür.</p>
+    <p>Ofis Balıkesir merkezdedir. Marmara ve Ege'deki on iki ilde işler yerinde yürütülür.</p>
   </div>
   <ul class="list">
     <li><b>Merkez</b><span>Karesi, Balıkesir</span></li>
-    <li><b>Hizmet bölgesi</b><span>Balıkesir, Çanakkale, İzmir, Bursa, Manisa</span></li>
+    <li><b>Hizmet bölgesi</b><span><a href="#bolge">12 il, haritada</a></span></li>
     <li><b>Çalışma şekli</b><span>Tasarımdan uygulamaya, taahhüt usulü</span></li>
     <li><b>Deneyim</b><span>Mimarlıkta 22 yıl</span></li>
   </ul>
