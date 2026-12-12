@@ -1,0 +1,37 @@
+name: Instagram akisini guncelle
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # her gun 07:17 (Turkiye saati)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Akisi cek
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/instagram_feed.py
+      - name: Degisiklik varsa kaydet
+        run: |
+          git config user.name "amorf-site-bot"
+          git config user.email "info@amorfmimarlik.com.tr"
+          git add ig
+          if git diff --cached --quiet; then
+            echo "Yeni paylasim yok."
+          else
+            git commit -m "Instagram akisi guncellendi"
+            git push
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
