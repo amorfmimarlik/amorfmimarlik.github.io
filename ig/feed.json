@@ -2,6 +2,15 @@
  "username": "amorf.restorasyon.mimarlik",
  "items": [
   {
+   "id": "18122392886013589",
+   "image": "ig/18122392886013589.jpg",
+   "link": "https://www.instagram.com/reel/Dg8J9RGuYM4/",
+   "video": true,
+   "reel": true,
+   "date": "2026-12-14",
+   "text": "Tarihi yapıda güçlendirme, duvarı yıkıp yeniden yapmak değildir. 🧱 Yapı için hazırlanan güçlendirme projesine göre duvarları bazalt meş ile "
+  },
+  {
    "id": "17882818113633876",
    "image": "ig/17882818113633876.jpg",
    "link": "https://www.instagram.com/reel/Dg5lIv8MSR8/",
@@ -63,15 +72,6 @@
    "reel": true,
    "date": "2026-11-20",
    "text": "Bu altın boya değil. ✨"
-  },
-  {
-   "id": "18120485362971374",
-   "image": "ig/18120485362971374.jpg",
-   "link": "https://www.instagram.com/p/Df5C64FjCRA/",
-   "video": false,
-   "reel": false,
-   "date": "2026-11-18",
-   "text": "Tarihi yapınızı restore ettirmeyi mi düşünüyorsunuz? 🏛️"
   }
  ]
 }
