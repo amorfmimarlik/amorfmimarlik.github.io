@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KVKK Aydınlatma Metni | Amorf Restorasyon Mimarlık</title>
+<meta name="description" content="Amorf Restorasyon Mimarlık kişisel verilerin işlenmesine ilişkin KVKK aydınlatma metni: işlenen veriler, amaçlar, aktarım, saklama süresi ve haklarınız.">
+<link rel="canonical" href="https://amorfmimarlik.com.tr/kvkk-aydinlatma-metni.html">
+<link rel="preload" href="hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fontlar.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/* VOICE  occasion, hushed: an architect's monograph for a restoration office
+   IDEA   a restoration drawing sheet: one exact line elevation, fine rules, dimension marks
+   PICTURE a large hand-built elevation of a two-storey Ayvalık stone house with cumba, drawn line by line on a concrete plane
+   COLOUR white, near-black ink, concrete planes, black bands, safety yellow on the WhatsApp button only
+   TYPE   Hanken Grotesk 300/500 for display, Hanken Grotesk 400 for text
+   LAYOUT laptop: title column left, drawing plane running to the right edge; phone: title, drawing, buttons */
+:root{color-scheme:light;--bg:#ffffff;--ink:#141414;--mute:#5c5c58;--plane:#e3e3df;--rule:#d4d4cf;--dark:#141414;--dark-ink:#f1f0eb;--yel:#ffe600}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,48px);font-weight:400}
+h3{font-size:21px;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{color:inherit}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;font:500 16px/1 "Hanken Grotesk",sans-serif;text-decoration:none;border:1px solid currentColor;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.wa{background:var(--yel);color:#141414;border-color:var(--yel)}
+.btn.wa:hover{background:#141414;color:var(--yel);border-color:#141414}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.nowrap{white-space:nowrap}
+
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font-weight:600;font-size:19px;letter-spacing:.08em;text-decoration:none;margin-right:auto}
+.logo span{font-weight:300;letter-spacing:0;margin-left:8px;color:var(--mute)}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:10px 12px;text-decoration:none;font-size:15px;color:var(--mute)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:900px){.nav ul{display:none}}
+@media(max-width:420px){.logo span{display:none}}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - 64px),860px);border-bottom:1px solid var(--rule)}
+.hero .txt{padding:clamp(40px,6vw,96px) clamp(24px,4vw,64px) clamp(32px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.hero h1{font-size:clamp(40px,5vw,68px);font-weight:300;margin-bottom:24px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
+.facts div{padding:16px 12px 0 0}
+.facts b{display:block;font-size:clamp(26px,2.6vw,36px);font-weight:400;letter-spacing:-.02em;line-height:1.1}
+.facts span{font-size:14px;color:var(--mute)}
+.sheet{background:var(--plane);position:relative;display:flex;flex-direction:column}
+.sheet .fig{flex:1;position:relative;min-height:420px}
+.sheet svg{position:absolute;inset:0;width:100%;height:100%}
+
+.cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px max(5vw,16px) 16px 24px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 2.6s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.hero .txt{padding-right:max(5vw,16px);gap:32px}.sheet .fig{min-height:0;aspect-ratio:1/1}.hero .facts{order:3}}
+
+.photo{position:relative;height:clamp(320px,62vw,760px);background:var(--dark)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.photo figcaption{position:absolute;left:max(5vw,16px);bottom:24px;max-width:min(520px,calc(100% - 32px));background:var(--bg);color:var(--ink);padding:16px 20px;font-size:15px}
+.photo figcaption b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
+
+.law .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.law h2{font-size:clamp(32px,4.4vw,56px);font-weight:300}
+.law p{font-size:18px;max-width:52ch}
+.law small{display:block;margin-top:16px;font-size:14px;color:var(--mute)}
+
+.steps{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:4em minmax(0,16em) minmax(0,1fr);gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule)}
+.steps .n{font-size:15px;color:var(--mute)}
+.steps h3{font-size:clamp(22px,2.2vw,28px);font-weight:400}
+.steps p{color:var(--mute);max-width:56ch}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+@media(max-width:760px){.steps li{grid-template-columns:4em minmax(0,1fr);gap:4px 8px}.steps .n{white-space:nowrap}.steps p{grid-column:2}.head,.law .wrap{grid-template-columns:1fr}}
+
+#hizmetler{background:var(--dark);color:var(--dark-ink)}
+#hizmetler .lead{color:#b4b3ad}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-top:1px solid #3d3d3a}
+.svc div{padding:28px 28px 32px 0;border-bottom:1px solid #3d3d3a}
+.svc h3{font-weight:400;font-size:24px;margin-bottom:10px}
+.svc p{color:#b4b3ad;max-width:34ch}
+@media(max-width:860px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}}
+
+.work{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);margin-top:48px;align-items:start}
+.work+.work{margin-top:clamp(56px,8vw,112px)}
+.work.rev{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.work.rev .pics{order:2}
+.pics{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:6px}
+.pics img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.pics img:first-child{grid-row:span 2;aspect-ratio:auto}
+.pics.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pics.two img:first-child{grid-row:auto;aspect-ratio:3/4}
+.work .meta{font-size:14px;color:var(--mute);padding-bottom:12px;margin-bottom:20px;border-bottom:1px solid var(--rule)}
+.work h3{font-size:clamp(26px,2.6vw,34px);font-weight:400;margin-bottom:16px}
+.work p+p{margin-top:12px}
+.role{margin-top:20px!important;padding:14px 16px;background:var(--plane);font-size:15px}
+.work .txt{position:sticky;top:96px}
+@media(max-width:800px){.work,.work.rev{grid-template-columns:1fr}.work.rev .pics{order:0}.work .txt{position:static}}
+
+#yardim{background:var(--plane)}
+.aidtop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:40px}
+.aidtop div{background:var(--bg);padding:24px}
+.aidtop b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.aidtop span{display:block;margin-top:8px;color:var(--mute);font-size:15px}
+.aid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:6px}
+.aid div{background:var(--bg);padding:28px 24px}
+.aid h3{font-weight:400;font-size:22px;margin-bottom:12px}
+.aid ul{margin:0;padding-left:18px;color:var(--mute)}
+.aid li+li{margin-top:6px}
+.aid li b{color:var(--ink);font-weight:500}
+.src{margin-top:24px!important;font-size:14px;color:var(--mute);max-width:80ch}
+@media(max-width:760px){.aidtop{grid-template-columns:1fr}.aid{grid-template-columns:1fr}}
+
+#bolge{border-top:1px solid var(--rule)}
+.mapimg{margin:40px 0 0;width:100%}
+.mapimg img{width:100%;height:auto}
+.tech{margin-top:clamp(56px,8vw,112px)}
+.tech .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.tech h3{font-size:clamp(26px,2.6vw,34px);font-weight:400}
+.tech .top p{color:var(--mute)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px;margin-top:24px}
+.tgrid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tgrid figure{margin:0}
+.tgrid .ph{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:4px}
+.tgrid img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tgrid .ph img:first-child{aspect-ratio:auto;height:100%}
+.tgrid figcaption{margin-top:10px;font-size:15px;color:var(--mute)}
+.tgrid figcaption b{display:block;color:var(--ink);font-weight:500;font-size:17px}
+@media(max-width:900px){.tgrid,.tgrid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.tech .top{grid-template-columns:1fr}}
+@media(max-width:520px){.tgrid,.tgrid.four{grid-template-columns:1fr}}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about p{margin-top:16px;max-width:58ch}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.list li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.list b{font-weight:400;color:var(--mute)}
+@media(max-width:760px){.about{grid-template-columns:1fr}.list li{grid-template-columns:7.5em minmax(0,1fr)}}
+
+#iletisim{background:var(--dark);color:var(--dark-ink)}
+.ct{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:end}
+.ct h2{font-size:clamp(34px,4.6vw,60px);font-weight:300}
+.ct p{margin:20px 0 32px;max-width:50ch;color:#b4b3ad}
+.ct .acts{display:flex;gap:12px;flex-wrap:wrap}
+.ct .btn:not(.wa):hover{background:var(--dark-ink);color:#141414;border-color:var(--dark-ink)}
+.ct dl{margin:0;border-top:1px solid #3d3d3a}
+.ct dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid #3d3d3a}
+.ct dt{color:#b4b3ad}
+.ct dd{margin:0}
+.ct dd a{text-decoration:none}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+
+footer{background:var(--dark);color:#9a9994;padding:24px max(5vw,16px) 32px;font-size:14px;border-top:1px solid #2e2e2b}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}html{scroll-behavior:auto}}
+.logo{display:block;margin-right:auto;line-height:0}.logo img{height:50px;width:auto}.nav .wrap{min-height:72px}html{scroll-padding-top:76px}footer .flogo{flex-basis:100%;line-height:0;margin-bottom:8px}footer .flogo img{height:96px;width:auto;filter:invert(1);opacity:.92}
+</style>
+<style>
+.art{max-width:760px;margin:0 auto}
+.art .kick{font-size:14px;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:28px}
+.art h1{font-size:clamp(34px,4.6vw,56px);font-weight:300;margin-bottom:24px}
+.art h2{font-size:clamp(26px,3vw,34px);font-weight:400;margin:56px 0 18px;padding-top:20px;border-top:1px solid var(--ink)}
+.art p{margin-top:14px;font-size:17px;line-height:1.7}
+.art ul,.art ol{margin:14px 0 0;padding-left:22px;font-size:17px;line-height:1.7}
+.art li+li{margin-top:6px}
+.art .box{margin-top:22px;padding:20px 22px;background:var(--plane)}
+.art .box p:first-child{margin-top:0}
+.art .twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;margin-top:22px}
+.art .twocol div{background:var(--plane);padding:20px 22px}
+.art .twocol h3{font-weight:500;font-size:19px;margin-bottom:8px}
+.art .twocol p{margin-top:8px;font-size:16px}
+.art .cta{margin-top:56px;padding:28px;background:var(--dark);color:var(--dark-ink)}
+.art .cta h2{border:0;margin:0 0 10px;padding:0}
+.art .cta p{color:#b4b3ad}
+.art .cta .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.art .cta .btn:not(.wa):hover{background:var(--dark-ink);color:#141414;border-color:var(--dark-ink)}
+.art .srcs{margin-top:56px;font-size:15px;color:var(--mute)}
+.art .srcs h2{font-size:22px}
+.art .srcs li{font-size:15px}
+.art a{text-underline-offset:3px}
+@media(max-width:640px){.art .twocol{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="./"><img src="amorf-logo-yatay.svg" alt="Amorf Restorasyon Mimarlık" width="242" height="65"></a>
+  <ul>
+    <li><a href="./#surec">Süreç</a></li>
+    <li><a href="./#hizmetler">Hizmetler</a></li>
+    <li><a href="./#calismalar">Çalışmalar</a></li>
+    <li><a href="./#yardim">Devlet desteği</a></li>
+  </ul>
+  <a class="btn" href="./#iletisim">İletişim</a>
+</div></header>
+<main class="band"><article class="art">
+  <p class="kick">Hukuki metinler · Son güncelleme: 18 Aralık 2026</p>
+  <h1>KVKK Aydınlatma Metni</h1>
+<p class="lead">Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, veri sorumlusu sıfatıyla Amorf Restorasyon Mimarlık Ticaret Limited Şirketi ("Amorf") tarafından, kişisel verilerinizin nasıl işlendiği hakkında sizi bilgilendirmek için hazırlanmıştır.</p>
+<h2>1. Veri sorumlusu</h2><div class="box"><p><b>Amorf Restorasyon Mimarlık Ticaret Limited Şirketi</b><br>Çay Mah. Dereboyu 1. Cad. No:54 D:B<br>10030 Karesi/Balıkesir<br>E-posta: <a href="mailto:info@amorfmimarlik.com.tr">info@amorfmimarlik.com.tr</a><br>Telefon ve WhatsApp: <a href="tel:+905374861092">0537 486 10 92</a></p></div>
+<h2>2. Hangi kişisel verileri işliyoruz?</h2>
+<ul><li><b>Kimlik:</b> ad, soyad; sözleşme ve fatura için gerekirse T.C. kimlik numarası ya da vergi numarası.</li>
+<li><b>İletişim:</b> telefon numarası, e-posta adresi, yazışma ve fatura adresi.</li>
+<li><b>Yapı ve mülk bilgisi:</b> yapının adresi ve konumu, il, ilçe, ada ve parsel bilgisi, tapu kaydı ve tescil bilgileri, malik ya da hissedar bilgileri, yetki belgeleri.</li>
+<li><b>Görsel kayıt:</b> ön değerlendirme ve rölöve için bize gönderdiğiniz ya da yerinde çektiğimiz yapı fotoğrafları ve videoları, sesli mesajlar.</li>
+<li><b>Müşteri işlem:</b> teklif, sözleşme, proje ve uygulama kayıtları, kurum başvuruları, ödeme ve fatura bilgileri.</li>
+<li><b>İşlem güvenliği:</b> sitemizi ziyaret ettiğinizde barındırma hizmeti tarafından tutulan teknik kayıtlar (IP adresi, tarih ve saat, tarayıcı bilgisi).</li></ul>
+<p>Yapınızın fotoğraflarında sizin ya da başkalarının yüzü, araç plakası gibi bilgiler görünüyorsa göndermeden önce bunları kırpmanızı rica ederiz.</p>
+<h2>3. Kişisel verilerinizi hangi amaçlarla işliyoruz?</h2>
+<ul><li>Ücretsiz ön değerlendirme yapmak, yapınız hakkında bilgi ve teklif vermek,</li>
+<li>Rölöve, restitüsyon ve restorasyon projelerini hazırlamak, uygulamayı yürütmek ve denetlemek,</li>
+<li>Koruma bölge kurulu, KUDEB, belediye ve ilgili kurumlara izin ve onay başvurularını yapmak, devlet desteği başvurularında size yardımcı olmak,</li>
+<li>Sözleşme, fatura, muhasebe ve vergi yükümlülüklerini yerine getirmek,</li>
+<li>Talep ve şikâyetlerinizi yanıtlamak, sizinle iletişim kurmak,</li>
+<li>Sitemizin güvenliğini sağlamak ve hukuki uyuşmazlıklarda haklarımızı korumak.</li></ul>
+<h2>4. Hukuki sebepler ve toplama yöntemi</h2>
+<p>Kişisel verileriniz; WhatsApp, telefon, e-posta, Instagram mesajları, yüz yüze görüşmeler ve yapı başındaki incelemeler aracılığıyla, kısmen otomatik ya da otomatik olmayan yollarla toplanır. Verileriniz KVKK'nın 5. maddesinin 2. fıkrasındaki şu hukuki sebeplere dayanılarak işlenir: kanunlarda açıkça öngörülmesi (a), bir sözleşmenin kurulması ya da ifasıyla doğrudan ilgili olması (c), veri sorumlusunun hukuki yükümlülüğünü yerine getirmesi (ç), bir hakkın tesisi, kullanılması ya da korunması (e) ve temel hak ve özgürlüklerinize zarar vermemek kaydıyla meşru menfaatimiz (f).</p>
+<p>Tamamlanan işlerin fotoğraflarını sitemizde ya da sosyal medya hesaplarımızda yalnızca yapı görselleri olarak, kişileri ve adresi tanınır kılmadan paylaşırız. Kişilerin tanınabildiği görselleri ancak açık rızanızla paylaşırız.</p>
+<h2>5. Kişisel verilerinizi kimlere aktarıyoruz?</h2>
+<ul><li>İzin ve onay süreçleri için koruma bölge kurulu müdürlükleri, KUDEB, belediyeler, il özel idareleri, Vakıflar Genel Müdürlüğü ve Kültür ve Turizm Bakanlığı gibi kamu kurumlarına: işin gerektirdiği yapı, mülk ve kimlik bilgileri.</li>
+<li>Projenin ve uygulamanın yürütülmesi için birlikte çalıştığımız mühendis, restoratör ve uygulama ekiplerine: yalnızca işin gerektirdiği ölçüde.</li>
+<li>Muhasebe ve vergi işlemleri için mali müşavirimize: fatura bilgileri.</li>
+<li>Kanunen yetkili kamu kurum ve kuruluşlarına ve yargı mercilerine: talep edilmesi hâlinde ve yalnızca gerekli ölçüde.</li></ul>
+<p>Bize WhatsApp, Instagram ya da e-posta üzerinden ulaştığınızda yazışmalarınız bu hizmetleri sunan şirketlerin (ör. WhatsApp ve Instagram için Meta) yurt dışındaki sunucularında da işlenir. Sitemiz yurt dışında sunucuları bulunan bir barındırma hizmeti (GitHub Pages) üzerinden yayınlanır. Bu aktarımlar KVKK'nın 9. maddesine uygun olarak yapılır.</p>
+<h2>6. Ne kadar süre saklıyoruz?</h2>
+<p>Kişisel verilerinizi işlendikleri amaç için gereken süre boyunca saklarız. Sözleşme, proje ve fatura kayıtları Türk Ticaret Kanunu, Vergi Usul Kanunu ve mesleki sorumluluk süreleri boyunca (10 yıla kadar) saklanır. İşe dönüşmeyen ön değerlendirme yazışmaları ve fotoğraflar, son görüşmeden itibaren en geç 2 yıl içinde silinir. Süre dolduğunda verileriniz silinir, yok edilir ya da anonim hâle getirilir.</p>
+<h2>7. KVKK'nın 11. maddesindeki haklarınız</h2>
+<p>Veri sorumlusuna başvurarak şunları talep edebilirsiniz:</p>
+<ul><li>Kişisel verilerinizin işlenip işlenmediğini öğrenmek ve işlenmişse buna ilişkin bilgi istemek,</li>
+<li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenmek,</li>
+<li>Yurt içinde ya da yurt dışında aktarıldığı üçüncü kişileri bilmek,</li>
+<li>Eksik ya da yanlış işlenmişse düzeltilmesini istemek,</li>
+<li>KVKK'nın 7. maddesindeki şartlar çerçevesinde silinmesini ya da yok edilmesini istemek,</li>
+<li>Düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini istemek,</li>
+<li>Münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etmek,</li>
+<li>Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etmek.</li></ul>
+<h2>8. Nasıl başvurabilirsiniz?</h2>
+<p>Taleplerinizi, kimliğinizi doğrulayan bilgilerle birlikte yukarıdaki adrese yazılı olarak ya da <a href="mailto:info@amorfmimarlik.com.tr">info@amorfmimarlik.com.tr</a> adresine e-postayla iletebilirsiniz. Başvurunuz, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak en geç 30 gün içinde ücretsiz sonuçlandırılır; işlemin ayrıca bir maliyet gerektirmesi hâlinde Kurul'ca belirlenen ücret alınabilir.</p>
+</article></main>
+<footer><div class="wrap">
+  <span class="flogo"><img src="amorf-logo.svg" alt="" width="134" height="142" loading="lazy"></span>
+  <span>Amorf Restorasyon Mimarlık Ticaret Limited Şirketi</span>
+  <span class="yasal"><a href="kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a> · <a href="gizlilik-politikasi.html">Gizlilik Politikası</a> · <a href="cerez-politikasi.html">Çerez Politikası</a></span>
+  <span>© 2026 · amorfmimarlik.com.tr</span>
+   <span>Açıkyok tarafından tasarlanmıştır</span>
+</div></footer>
+</body>
+</html>
