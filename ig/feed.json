@@ -2,6 +2,15 @@
  "username": "amorf.restorasyon.mimarlik",
  "items": [
   {
+   "id": "18383737453210825",
+   "image": "ig/18383737453210825.jpg",
+   "link": "https://www.instagram.com/reel/DhJB9LPuTlG/",
+   "video": true,
+   "reel": true,
+   "date": "2026-12-19",
+   "text": "Ahşap yapılarda taşıyıcı karkas sistemini dikmeler, kuşaklar, kirişler ve çapraz dikmeler oluşturur. Kurt yeniği nedeniyle taşıyıcılığını ka"
+  },
+  {
    "id": "17924408490530289",
    "image": "ig/17924408490530289.jpg",
    "link": "https://www.instagram.com/reel/DhES1OTvp6d/",
@@ -62,15 +71,6 @@
    "video": true,
    "reel": true,
    "date": "2026-12-06",
-   "text": ""
-  },
-  {
-   "id": "18111992519571493",
-   "image": "ig/18111992519571493.jpg",
-   "link": "https://www.instagram.com/reel/Dgk-xZtxjyD/",
-   "video": true,
-   "reel": true,
-   "date": "2026-12-05",
    "text": ""
   }
  ]
