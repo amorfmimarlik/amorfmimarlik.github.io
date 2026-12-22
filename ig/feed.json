@@ -2,6 +2,15 @@
  "username": "amorf.restorasyon.mimarlik",
  "items": [
   {
+   "id": "18121270427604864",
+   "image": "ig/18121270427604864.jpg",
+   "link": "https://www.instagram.com/reel/DhOMMqTMlMh/",
+   "video": true,
+   "reel": true,
+   "date": "2026-12-21",
+   "text": "Geleneksel mimarimizin özgün tekniklerinden bağdadi, ahşap karkas üzerine 1–1,5 cm aralıklarla çakılan yatay çıtaların sıvanmasıyla uygulanı"
+  },
+  {
    "id": "18383737453210825",
    "image": "ig/18383737453210825.jpg",
    "link": "https://www.instagram.com/reel/DhJB9LPuTlG/",
@@ -63,15 +72,6 @@
    "reel": true,
    "date": "2026-12-12",
    "text": "Restorasyonda ilk iş balyoz değil, hasar tespiti. 🔍 İstanbul'daki ahşap ev projemizde sökümden önce her pencereyi, her dikmeyi tek tek incel"
-  },
-  {
-   "id": "18118082063126760",
-   "image": "ig/18118082063126760.jpg",
-   "link": "https://www.instagram.com/reel/DgnjkC4uFPR/",
-   "video": true,
-   "reel": true,
-   "date": "2026-12-06",
-   "text": ""
   }
  ]
 }
