@@ -2,6 +2,15 @@
  "username": "amorf.restorasyon.mimarlik",
  "items": [
   {
+   "id": "18041803358659141",
+   "image": "ig/18041803358659141.jpg",
+   "link": "https://www.instagram.com/reel/DhbDeZsPynW/",
+   "video": true,
+   "reel": true,
+   "date": "2026-12-26",
+   "text": "Tarihi yapıda çatı, yapıyı yağmurdan ve kardan koruyan ilk kalkandır. Bu yapımızda ahşap elemanlar ve kiremitler kullanılamayacak durumdaydı"
+  },
+  {
    "id": "18120503372602952",
    "image": "ig/18120503372602952.jpg",
    "link": "https://www.instagram.com/reel/DhYesJrBgdB/",
@@ -63,15 +72,6 @@
    "reel": true,
    "date": "2026-12-14",
    "text": "Tarihi yapıda güçlendirme, duvarı yıkıp yeniden yapmak değildir. 🧱 Yapı için hazırlanan güçlendirme projesine göre duvarları bazalt meş ile "
-  },
-  {
-   "id": "17882818113633876",
-   "image": "ig/17882818113633876.jpg",
-   "link": "https://www.instagram.com/reel/Dg5lIv8MSR8/",
-   "video": true,
-   "reel": true,
-   "date": "2026-12-13",
-   "text": "Tarihi yapıda söküm, yıkım değildir. 🛠️ Ahşap binamızda sıva raspalarını itinayla yaptık; alttan çıkan bağdadi çıtaları ve ahşap karkası tek"
   }
  ]
 }
