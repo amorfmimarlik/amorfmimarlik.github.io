@@ -2,6 +2,15 @@
  "username": "amorf.restorasyon.mimarlik",
  "items": [
   {
+   "id": "18115286246189707",
+   "image": "ig/18115286246189707.jpg",
+   "link": "https://www.instagram.com/reel/DhlWt2FnJY-/",
+   "video": true,
+   "reel": true,
+   "date": "2026-12-30",
+   "text": "Tarihi bir yapı nasıl ayağa kalkar? Önce rölöve, sonra restitüsyon, en son restorasyon projesi. Her aşama sırayla kurul onayından geçer. 📐"
+  },
+  {
    "id": "18189559483427399",
    "image": "ig/18189559483427399.jpg",
    "link": "https://www.instagram.com/reel/Dhix58hHoEx/",
@@ -63,15 +72,6 @@
    "reel": true,
    "date": "2026-12-19",
    "text": "Ahşap yapılarda taşıyıcı karkas sistemini dikmeler, kuşaklar, kirişler ve çapraz dikmeler oluşturur. Kurt yeniği nedeniyle taşıyıcılığını ka"
-  },
-  {
-   "id": "17924408490530289",
-   "image": "ig/17924408490530289.jpg",
-   "link": "https://www.instagram.com/reel/DhES1OTvp6d/",
-   "video": true,
-   "reel": true,
-   "date": "2026-12-17",
-   "text": "Volta döşeme, çelik I profiller arasına tuğlaların kemer şeklinde yerleştirilmesiyle oluşturulmuş döşeme sistemidir. 19. yüzyılın ikinci yar"
   }
  ]
 }
