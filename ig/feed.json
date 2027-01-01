@@ -2,6 +2,15 @@
  "username": "amorf.restorasyon.mimarlik",
  "items": [
   {
+   "id": "18084630401411476",
+   "image": "ig/18084630401411476.jpg",
+   "link": "https://www.instagram.com/reel/DhnZHszoCay/",
+   "video": true,
+   "reel": true,
+   "date": "2026-12-31",
+   "text": "Yeni yıl, her şeye sıfırdan başlamak değildir. Bazen en güzel başlangıç, var olanı onarmaktır."
+  },
+  {
    "id": "18115286246189707",
    "image": "ig/18115286246189707.jpg",
    "link": "https://www.instagram.com/reel/DhlWt2FnJY-/",
@@ -63,15 +72,6 @@
    "reel": true,
    "date": "2026-12-21",
    "text": "Geleneksel mimarimizin özgün tekniklerinden bağdadi, ahşap karkas üzerine 1–1,5 cm aralıklarla çakılan yatay çıtaların sıvanmasıyla uygulanı"
-  },
-  {
-   "id": "18383737453210825",
-   "image": "ig/18383737453210825.jpg",
-   "link": "https://www.instagram.com/reel/DhJB9LPuTlG/",
-   "video": true,
-   "reel": true,
-   "date": "2026-12-19",
-   "text": "Ahşap yapılarda taşıyıcı karkas sistemini dikmeler, kuşaklar, kirişler ve çapraz dikmeler oluşturur. Kurt yeniği nedeniyle taşıyıcılığını ka"
   }
  ]
 }
