@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Gorsel kutuphanesi
+        run: pip install pillow==12.0.0
       - name: Akisi cek
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
