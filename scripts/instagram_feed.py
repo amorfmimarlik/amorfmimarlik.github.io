@@ -5,6 +5,7 @@ IG_TOKEN (sistem kullanicisi erisim anahtari) ile Amorf'un Instagram
 isletme hesabindaki son paylasimlari ceker, kapak gorsellerini ig/
 klasorune indirir ve ig/feed.json dosyasini yazar. Site bu JSON'u okur.
 """
+import io
 import json
 import os
 import sys
@@ -12,9 +13,13 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from PIL import Image
+
 GRAPH = "https://graph.facebook.com"
 LIMIT = 8
 OUT = Path("ig")
+MAX_W = 720      # kapak en fazla bu genislikte
+MAX_KB = 150     # ve bu boyutta
 
 
 def get(path, **params):
@@ -22,6 +27,19 @@ def get(path, **params):
     url = f"{GRAPH}/{path}?{urllib.parse.urlencode(params)}"
     with urllib.request.urlopen(url, timeout=30) as r:
         return json.load(r)
+
+
+def kucult(data):
+    """Kapak gorselini site icin kucultur (en fazla MAX_W piksel, MAX_KB KB)."""
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    if im.width > MAX_W:
+        im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
+    for q in (82, 75, 68, 60, 50):
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
+        if buf.tell() <= MAX_KB * 1024:
+            break
+    return buf.getvalue()
 
 
 def find_ig_user():
@@ -56,7 +74,7 @@ def main():
         if not dest.exists():
             req = urllib.request.Request(img_url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=60) as r:
-                dest.write_bytes(r.read())
+                dest.write_bytes(kucult(r.read()))
         keep.add(name)
         caption = (m.get("caption") or "").strip()
         first_line = caption.split("\n")[0][:140]
